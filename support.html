@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shotclean — Support</title>
+<style>
+  :root { color-scheme: light dark; }
+  body {
+    font: 17px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    max-width: 40rem; margin: 0 auto; padding: 3rem 1.25rem 6rem;
+    color: #1c1f26; background: #fff;
+  }
+  @media (prefers-color-scheme: dark) { body { color: #e8eaee; background: #14161a; } }
+  h1 { font-size: 2rem; letter-spacing: -0.02em; margin-bottom: 0.25rem; }
+  h2 { font-size: 1.1rem; margin-top: 2.25rem; }
+  .sub { color: #6a7180; margin-top: 0; }
+  code { font-size: 0.9em; background: rgba(127,127,127,0.15); padding: 0.1em 0.35em; border-radius: 4px; }
+</style>
+</head>
+<body>
+
+<h1>Shotclean Support</h1>
+<p class="sub">Email <a href="mailto:TechBitsMix@gmail.com">TechBitsMix@gmail.com</a> — I read everything.</p>
+
+<h2>Why did it flag something I wanted to keep?</h2>
+<p>Open the item and it will tell you which rule caught it and the text it read.
+If the rule is wrong for you, edit it in the Rules tab — changes apply instantly,
+with no re-scan.</p>
+
+<h2>Lots of screenshots say "couldn't be read"</h2>
+<p>Their originals live in iCloud rather than on the phone, so there was nothing to
+analyse. Shotclean deliberately protects those rather than judging them on evidence
+it doesn't have. To include them, turn on <em>Download originals from iCloud</em>
+on the Scan tab and run it again, ideally on Wi-Fi and charging.</p>
+
+<h2>I deleted things — are they really gone?</h2>
+<p>No, and that is on purpose. They are in <strong>Photos → Albums → Recently
+Deleted</strong> for 30 days. Emptying that album is a second step only you can
+take; no app is allowed to do it for you.</p>
+
+<h2>The sensitive-content check says it is unavailable</h2>
+<p>Apple's analyser only runs when you have turned on <em>Settings → Privacy &amp;
+Security → Sensitive Content Warning</em>. There is no way for an app to work
+around that.</p>
+
+<h2>The Mac helper won't connect</h2>
+<p>Ollama listens only on <code>127.0.0.1</code> by default, so your phone is
+refused. In the Ollama app, turn on <em>Expose Ollama to the network</em>, or run
+<code>launchctl setenv OLLAMA_HOST "0.0.0.0:11434"</code> and restart it. Also
+check macOS's firewall, and that the phone is on Wi-Fi rather than cellular.</p>
+
+<h2>I paid and it says locked</h2>
+<p>Tap <em>Restore purchase</em> on the Pro screen while signed in to the Apple
+Account you bought it with.</p>
+
+<footer style="margin-top:4rem;color:#6a7180;font-size:0.9rem">© 2026 TechBitsMix</footer>
+
+</body>
+</html>
